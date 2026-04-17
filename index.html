@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Grid Tap - Unit 9: Social Issues</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Start Screen -->
+  <div class="overlay active" id="startScreen">
+    <div class="overlay-card">
+      <h2>Audio Grid Tap</h2>
+      <p class="subtitle">
+        Listen to the audio and tap the correct word on the grid.
+        Clear all 16 words to win!
+      </p>
+      <button class="overlay-btn" id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+  <!-- End Screen -->
+  <div class="overlay" id="endScreen">
+    <div class="overlay-card">
+      <h2>Well Done!</h2>
+      <p class="subtitle">You cleared the entire grid!</p>
+      <div class="stats-row">
+        <div class="stat-block">
+          <span class="big-num" id="finalMistakes">0</span>
+          <span class="stat-desc">Mistakes</span>
+        </div>
+        <div class="stat-block">
+          <span class="big-num" id="finalTime">0:00</span>
+          <span class="stat-desc">Time</span>
+        </div>
+      </div>
+      <button class="overlay-btn" id="replayBtn">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Title -->
+  <div class="title-bar">
+    <span class="title-unit">Unit 9</span>
+    <span class="title-divider"></span>
+    <span class="title-topic">Social Issues</span>
+  </div>
+  <div class="title-sub">
+    <span>Paragraph D</span>
+    <span class="title-dot"></span>
+    <span>Nouns</span>
+    <span class="title-dot"></span>
+    <span>Sound Recognition</span>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="stat">
+      <span class="stat-label">Found</span>
+      <span class="stat-value" id="scoreDisplay">0/16</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Mistakes</span>
+      <span class="stat-value" id="mistakesDisplay">0</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Time</span>
+      <span class="stat-value" id="timerDisplay">0:00</span>
+    </div>
+  </div>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Play Audio Button -->
+  <button class="play-btn" id="playBtn" disabled>
+    <span class="icon">&#9654;</span>
+    <span>Play Audio</span>
+  </button>
+
+  <!-- Hint -->
+  <div class="hint-bar">
+    <span class="hint-text" id="hintText"></span>
+  </div>
+
+  <!-- Word Grid -->
+  <div class="grid-container">
+    <div class="word-grid" id="wordGrid"></div>
+  </div>
+
+  <!-- Feedback Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Audio element -->
+  <audio id="audioPlayer" preload="auto"></audio>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
